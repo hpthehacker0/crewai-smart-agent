@@ -5,6 +5,13 @@ A production-style, multi-agent AI system built with **CrewAI** and powered enti
 Unlike a basic "do-everything" agent, this project utilizes a **Router/Classifier pattern**. It evaluates user queries, calculates confidence scores, and dynamically routes the task to a specialized agent (Math, Weather, or General Knowledge). This ensures higher accuracy, faster execution, and better tool utilization.
 
 ---
+## 🎥 Video Demo
+
+https://github.com/user-attachments/assets/4072357e-0a3b-4158-977c-16ea9b1661b6
+
+
+
+---
 
 ## ✨ Features
 
@@ -77,7 +84,7 @@ Unlike a basic "do-everything" agent, this project utilizes a **Router/Classifie
 Run the main script to start the interactive terminal interface:
 
 ```bash
-python main.py
+python app.py
 ```
 
 ### Example Queries to Try
