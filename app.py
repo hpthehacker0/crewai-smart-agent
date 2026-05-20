@@ -5,7 +5,6 @@ import requests
 from dotenv import load_dotenv
 from crewai import Agent, Task, Crew, LLM
 from crewai.tools import tool
-from langchain_ollama import ChatOllama
 
 # Load environment variables (for WEATHER_API_KEY)
 load_dotenv()
